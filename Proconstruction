@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JojoProConstruction - International Builder & Renovation Services</title>
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Header & Language -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-helmet-safety text-amber-500 text-2xl"></i>
+                <span class="text-xl font-bold tracking-wider text-slate-800">JOJOPRO<span class="text-amber-500">CONSTRUCTION</span></span>
+            </div>
+            
+            <div class="relative inline-block text-left">
+                <select id="langDropdown" onchange="changeLanguage(this.value)" class="bg-slate-100 border border-slate-300 text-slate-700 py-1.5 px-3 rounded-lg text-sm font-medium focus:outline-none focus:ring-2 focus:ring-amber-500 cursor-pointer">
+                    <option value="en">🌐 English (EN)</option>
+                    <option value="id">🌐 Indonesia (ID)</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-slate-900 text-white py-24 md:py-32 overflow-hidden">
+        <!-- background uses your real house construction image 1000119333.jpg -->
+        <div class="absolute inset-0 opacity-40 bg-[url('1000119333.jpg')] bg-cover bg-center"></div>
+        <div class="absolute inset-0 bg-slate-950/60"></div>
+        <div class="container mx-auto px-6 relative z-10 text-center max-w-3xl">
+            <span id="hero-badge" class="bg-amber-500 text-slate-900 text-xs font-bold uppercase tracking-widest px-3 py-1 rounded-full">Professional Construction</span>
+            <h1 id="hero-title" class="text-4xl md:text-6xl font-extrabold mt-4 mb-6 leading-tight">Expert Builders For Your Dream Projects</h1>
+            <p id="hero-desc" class="text-lg md:text-xl text-slate-300 mb-8">From international-scale renovations to custom residential builds, we deliver top-tier craftsmanship worldwide.</p>
+            <a href="#contact" id="hero-btn" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-8 py-3.5 rounded-lg shadow-lg transition duration-300 inline-block">Get a Free Quote</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 id="services-heading" class="text-3xl font-bold text-slate-900 mb-4">Our Premium Services</h2>
+                <p id="services-sub" class="text-gray-600">We offer a comprehensive range of construction and remodeling solutions tailored to international standards.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 - House Building -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md overflow-hidden transition">
+                    <img src="1000119333.jpg" alt="House Build" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 id="srv1-title" class="text-xl font-bold mb-3 text-slate-800">House Construction</h3>
+                        <p id="srv1-desc" class="text-gray-600 text-sm leading-relaxed">Building modern, structural sound, and beautiful smart homes from the ground up.</p>
+                    </div>
+                </div>
+                <!-- Card 2 - Kitchen / Interior Renovation -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md overflow-hidden transition">
+                    <img src="1000119326.jpg" alt="Kitchen Renovation" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 id="srv2-title" class="text-xl font-bold mb-3 text-slate-800">Home Renovation</h3>
+                        <p id="srv2-desc" class="text-gray-600 text-sm leading-relaxed">Upgrade your kitchen, bathroom, or entire layout with premium international materials.</p>
+                    </div>
+                </div>
+                <!-- Card 3 - Electrical & Ceiling work -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md overflow-hidden transition">
+                    <img src="1000119392.jpg" alt="Ceiling and Lighting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 id="srv3-title" class="text-xl font-bold mb-3 text-slate-800">Electrical & Ceiling Solutions</h3>
+                        <p id="srv3-desc" class="text-gray-600 text-sm leading-relaxed">Expert installation of modern ceiling boards, lighting systems, and safe structural wiring.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Gallery Section -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 id="gallery-heading" class="text-3xl font-bold text-slate-900 mb-4">Our Real Work Gallery</h2>
+                <p id="gallery-sub" class="text-gray-600">Take a look at our on-site progress and completed premium interiors.</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="group relative overflow-hidden rounded-xl shadow-sm h-64">
+                    <img src="1000119376.jpg" alt="Structure Work" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-sm h-64">
+                    <img src="1000119380.jpg" alt="Wiring Work" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-sm h-64">
+                    <img src="1000119356.jpg" alt="Outdoor Work" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="group relative overflow-hidden rounded-xl shadow-sm h-64">
+                    <img src="1000119347.jpg" alt="Sanitary Installation" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 id="why-title" class="text-3xl font-bold mb-6">Why JojoProConstruction?</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-amber-500 text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h4 id="why1-title" class="font-bold text-lg">Certified Professionals</h4>
+                            <p id="why1-desc" class="text-slate-400 text-sm mt-1">Our engineers and craftsmen hold international building certifications.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="text-amber-500 text-xl mt-1"><i class="fa-solid fa-circle-check"></i></div>
+                        <div>
+                            <h4 id="why2-title" class="font-bold text-lg">On-Time Delivery</h4>
+                            <p id="why2-desc" class="text-slate-400 text-sm mt-1">Strict project timelines managed through advanced scheduling software.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative h-64 md:h-full min-h-[300px] rounded-2xl overflow-hidden shadow-xl">
+                <img src="1000119326.jpg" alt="Finished Kitchen" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="py-20 bg-white text-center">
+        <div class="container mx-auto px-6 max-w-xl">
+            <h2 id="contact-title" class="text-3xl font-bold text-slate-900 mb-4">Ready to Start Your Project?</h2>
+            <p id="contact-desc" class="text-gray-600 mb-8">Consult your building plan with our global team today. Consultations are completely free.</p>
+            <!-- WhatsApp Link format updated for +60 11-3330 4050 -->
+            <a href="https://wa.me/601133304050" target="_blank" class="inline-flex items-center space-x-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition duration-300">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                <span id="contact-btn">Chat via WhatsApp</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 py-8 border-t border-slate-900 text-center text-sm">
+        <p>&copy; 2026 JojoProConstruction. All rights reserved.</p>
+    </footer>
+
+    <!-- Multilingual Script Logic -->
+    <script>
+        const translations = {
+            en: {
+                "hero-badge": "Professional Construction",
+                "hero-title": "Expert Builders For Your Dream Projects",
+                "hero-desc": "From international-scale renovations to custom residential builds, we deliver top-tier craftsmanship worldwide.",
+                "hero-btn": "Get a Free Quote",
+                "services-heading": "Our Premium Services",
+                "services-sub": "We offer a comprehensive range of construction and remodeling solutions tailored to international standards.",
+                "srv1-title": "House Construction",
+                "srv1-desc": "Building modern, structural sound, and beautiful smart homes from the ground up.",
+                "srv2-title": "Home Renovation",
+                "srv2-desc": "Upgrade your kitchen, bathroom, or entire layout with premium international materials.",
+                "srv3-title": "Electrical & Ceiling Solutions",
+                "srv3-desc": "Expert installation of modern ceiling boards, lighting systems, and safe structural wiring.",
+                "gallery-heading": "Our Real Work Gallery",
+                "gallery-sub": "Take a look at our on-site progress and completed premium interiors.",
+                "why-title": "Why JojoProConstruction?",
+                "why1-title": "Professionals experience",
+                "why1-desc": "Our Craftsmen experienced many years .",
+                "why2-title": "On-Time Delivery",
+                "why2-desc": "Strict project timelines managed through advanced scheduling software.",
+                "contact-title": "Ready to Start Your Project?",
+                "contact-desc": "Consult your building plan with our global team today. Consultations are completely free.",
+                "contact-btn": "Chat via WhatsApp"
+            },
+            id: {
+                "hero-badge": "Konstruksi Profesional",
+                "hero-title": "Tukang Ahli untuk Proyek Impian Anda",
+                "hero-desc": "Mulai dari renovasi skala internasional hingga pembangunan rumah kustom, kami menghadirkan keahlian terbaik di seluruh dunia.",
+                "hero-btn": "Dapatkan Penawaran Gratis",
+                "services-heading": "Layanan Premium Kami",
+                "services-sub": "Kami menawarkan berbagai solusi konstruksi dan renovasi yang disesuaikan dengan standar internasional.",
+                "srv1-title": "Pembangunan Rumah",
+                "srv1-desc": "Membangun rumah pintar yang modern, kokoh secara struktural, dan estetis dari nol.",
+                "srv2-title": "Renovasi Rumah",
+                "srv2-desc": "Perbarui dapur, kamar mandi, atau tata ruang rumah Anda dengan material internasional premium.",
+                "srv3-title": "Solusi Kelistrikan & Plafon",
+                "srv3-desc": "Pemasangan ahli untuk papan plafon modern, sistem pencahayaan, dan perkabelan struktural yang aman.",
+                "gallery-heading": "Galeri Kerja Nyata Kami",
+                "gallery-sub": "Lihat proses pengerjaan langsung di lapangan dan hasil interior premium kami.",
+                "why-title": "Mengapa JojoProConstruction?",
+                "why1-title": "Profesional Experience",
+                "why1-desc": "Tukang kami memiliki pengalaman puluhan tahun dalam bidang konstruksi.",
+                "why2-title": "Tepat Waktu",
+                "why2-desc": "Linimasa proyek yang ketat dan dikelola dengan peralatan lengkap.",
+                "contact-title": "Siap Memulai Proyek Anda?",
+                "contact-desc": "Konsultasikan rencana bangunan Anda dengan tim global kami hari ini. Konsultasi sepenuhnya gratis.",
+                "contact-btn": "Hubungi via WhatsApp"
+            }
+        };
+
+        function changeLanguage(lang) {
+            Object.keys(translations[lang]).forEach(id => {
+                const element = document.getElementById(id);
+                if (element) {
+                    element.innerText = translations[lang][id];
+                }
+            });
+            document.getElementById('langDropdown').value = lang;
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const browserLang = navigator.language || navigator.userLanguage;
+            if (browserLang.startsWith('id')) {
+                changeLanguage('id');
+            } else {
+                changeLanguage('en');
+            }
+        });
+    </script>
+</body>
+</html>
